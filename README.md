@@ -6,15 +6,20 @@ Created by
 - [Tayo, Josh Christian]
 - [Cornel, Kyle Louis]
 - [Floralde, Joaquin Jacobo]
-Business scope
+
+# Business scope
+
 This database focuses on selected Figaro Coffee locations in Quezon City, including:
 - TriNoma
 - WalterMart North EDSA
 - Sun Residence
 - Scout Magbanua
 - Philippine Heart Center
+
 The database is a proposed academic model and is not an official internal database of Figaro Coffee Company.
-Setup process
+
+# Setup process
+
 1. Open XAMPP. Download and install it first if it is not already installed.
 2. Start Apache and MySQL in the XAMPP Control Panel.
 3. Open http://localhost/phpmyadmin in a browser.
@@ -23,9 +28,13 @@ Setup process
 6. Click Go to import the file.
 7. The script will automatically create and select the database named figaro_coffee_db.
 8. Open figaro_coffee_db in the left sidebar to view the tables and sample records.
+
 If you prefer to create the database manually, create a database named figaro_coffee_db first, open it, and then import the SQL file.
-Database contents
+
+# Database contents
+
 The SQL file includes:
+
 - Eight relational tables
 - Primary and foreign key constraints
 - Sample Quezon City branch records
@@ -33,7 +42,9 @@ The SQL file includes:
 - Inventory reorder-level report
 - Sales summary by branch
 - Basic Create, Read, Update, and Delete examples
-Tables
+
+# Tables
+
 - Branches (branch_id INT PK; branch_name VARCHAR(100); location VARCHAR(255); city VARCHAR(100); contact_number VARCHAR(30); opening_date DATE; status ENUM)
 - Employees (employee_id INT PK; branch_id INT FK → Branches.branch_id; first_name VARCHAR(50); last_name VARCHAR(50); position VARCHAR(50); contact_number VARCHAR(30); email VARCHAR(100); hire_date DATE; status ENUM)
 - Customers (customer_id INT PK; first_name VARCHAR(50); last_name VARCHAR(50); contact_number VARCHAR(30); email VARCHAR(100); date_registered DATETIME)
